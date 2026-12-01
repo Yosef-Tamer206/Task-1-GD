@@ -19,6 +19,15 @@ A landing page concept for a digital forensics service, with a drag-and-drop evi
 - Font Awesome icons
 - Inter font (Google Fonts)
 
+## Project Structure
+
+```
+index.html
+css/style.css
+js/main.js
+```
+
+
 ## Run Locally
 
 ```bash
